@@ -9,7 +9,12 @@ public class Usuario {
     private String nome;
     private boolean status;
     private BigDecimal saldo;
+    public Usuario(String nome, boolean status, BigDecimal saldo){
+        this.nome = nome;
+        this.status = status;
+        this.saldo = saldo;
 
+    }
 
     public String getName(){
         return this.nome;
