@@ -1,6 +1,5 @@
 
 package com.macchiato;
-
 import java.math.BigDecimal;
 
 
@@ -30,6 +29,6 @@ public class Usuario {
             return false;
         }
         return this.senha.equals(senhaDigitada);
-            
+
     }
 }
