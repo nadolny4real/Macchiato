@@ -1,4 +1,4 @@
-# Macchiato - Experimental Java Mini Bank
+# Macchiato ☕ - Experimental Java Mini Bank
 
 This project was created for educational purposes to practice Java, Object-Oriented Programming (OOP), and database integration.
 
