@@ -1,34 +1,30 @@
-
 package com.macchiato;
+
 import java.math.BigDecimal;
 
-
 public class Usuario {
-    private String nome;
-    private boolean status;
-    private BigDecimal saldo;
+    private String login;
     private String senha;
-    public Usuario(String nome, boolean status, BigDecimal saldo, String senha){
-        this.nome = nome;
-        this.status = status;
-        this.saldo = saldo;
+    private BigDecimal saldo;
+
+    public Usuario(String login, String senha, BigDecimal saldo) {
+        this.login = login;
         this.senha = senha;
+        this.saldo = saldo;
     }
 
-    public String getName(){
-        return this.nome;
+    public String getLogin() {
+        return this.login;
     }
-    public Boolean getStatus(){
-        return this.status;
-    }
-    public BigDecimal getSaldo(){
+
+    public BigDecimal getSaldo() {
         return this.saldo;
     }
-    public boolean verificaSenha(String senhaDigitada){
-        if(senhaDigitada == null || this.senha == null){
+
+    public boolean verificaSenha(String senhaDigitada) {
+        if (senhaDigitada == null || this.senha == null) {
             return false;
         }
         return this.senha.equals(senhaDigitada);
-
     }
 }
